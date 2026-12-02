@@ -31,6 +31,9 @@ Video of the LED and the sensor.
   <source src="https://github.com/user-attachments/assets/df47cdf2-bc80-4ba3-9542-710a24b31a4f">
 </video>
 
+## Check In 2
+
+I did not reach my goal of having everything done and starting with my stretch goals, this was due to having gotten food poisoning and then a very high fever directly afterwards. Due to both those illnesses little progress was made on the project…
 
 
 ## SOURCES
