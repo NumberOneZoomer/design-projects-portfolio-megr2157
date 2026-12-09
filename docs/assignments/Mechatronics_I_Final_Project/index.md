@@ -64,14 +64,14 @@ Overall I was able to get my MVP done in a timely manner and I was also even abl
 I learnt a lot about how sensors and actuators work together to form one product. Such as the ultrasonic sensor controlling when the motor/LED will turn on, or how the servo and ultrasonic sensor work together to sweep then lock onto objects. While a bulk of the tracking and locking code was found online, I had to modify much of it to work with a motor and h-bridge, and I modified some of the radar code to provide a few visual improvements.
 
 ### What Was Difficult
-
 Firstly I got really sick with a very high fever in the middle of doing this project so I wasn't really able to keep the schedule I set myself at the start of doing this, however I was still able to complete everything I wanted to complete. Secondly, while the project does work as intended, it is quick finicky and the mounting of the ultrasonic sensor and motor to the servo is very fragile. The motor also only sweeps and then locks onto a stationary target rather than track and actively moving one as that was too complex for the amount of time I had and the parts I had on hand. 
 
 ### Improvements
-
 The first improvement would be for better mounting of the parts onto the servo motor as they are very fragile and would fall apart quite often during testing. The second improvement would be to use two ultrasonic sensors to have a wider range of tracking, along with helping making it more reliably lock onto objects. Thirdly I would switch out ultrasonic sensors for something like a Lidar or an infrared sensor as they are much more accurate. 
 
 
-## SOURCES
+## SOURCES/DOWNLOADS
 
 https://time.com/collections/best-inventions-2025/7318409/dreo-turbopoly-fan-707s/
+
+- [Raw PDF)](MECH_PDF)
