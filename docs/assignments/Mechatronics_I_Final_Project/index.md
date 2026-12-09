@@ -75,3 +75,5 @@ The first improvement would be for better mounting of the parts onto the servo m
 https://time.com/collections/best-inventions-2025/7318409/dreo-turbopoly-fan-707s/
 
 - [Raw PDF)](MECH_PDF)
+- [Arduino File](mech_final.ino)
+- [Processing File (Radar GUI)](Mech_Final_Radar.pde)
