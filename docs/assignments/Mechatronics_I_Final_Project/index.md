@@ -55,6 +55,8 @@ Here is the code of both the radar system and the arduino.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/ssDoaV2ijIs" frameborder="0" allowfullscreen></iframe>
 
+https://youtu.be/ssDoaV2ijIs?is=c7USthONTxHGXK3
+
 ## Reflection and Future Improvements
 
 # What Went Well 
