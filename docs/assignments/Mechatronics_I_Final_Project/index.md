@@ -48,12 +48,12 @@ I did not reach my goal of having everything done and starting with my stretch g
 ## Code
 Here is the code of both the radar system and the arduino.
 
-![Arduino Code](Arduino_Code.txt)
-![Radar Code (Processing 4)](Radar_Code.txt)
+- [Arduino Code](Arduino_Code.txt)
+- [Radar Code (Processing 4)](Radar_Code.txt)
 
 ## Final Video
 
-<iframe width="560" height="315" src="https://youtu.be/ssDoaV2ijIs?is=c7USthONTxHGXK3_" frameborder="0" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/ssDoaV2ijIs" frameborder="0" allowfullscreen></iframe>
 
 ## Reflection and Future Improvements
 
