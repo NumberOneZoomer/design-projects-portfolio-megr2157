@@ -40,7 +40,8 @@ I did not reach my goal of having everything done and starting with my stretch g
 ## Code
 Here is the code of both the radar system and the arduino.
 
-# Arduino 
+![Arduino Code](Arduino_Code.txt)
+![Radar Code (Processing 4)](Radar_Code.txt)
 
 ## Final Video
 
