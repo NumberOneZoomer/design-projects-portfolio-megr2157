@@ -44,6 +44,8 @@ Here is the code of both the radar system and the arduino.
 
 ## Final Video
 
+https://youtu.be/ssDoaV2ijIs?is=c7USthONTxHGXK3_
+
 ## SOURCES
 
 https://time.com/collections/best-inventions-2025/7318409/dreo-turbopoly-fan-707s/
