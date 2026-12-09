@@ -43,6 +43,11 @@ Here is the code of both the radar system and the arduino.
 ![Arduino Code](Arduino_Code.txt)
 ![Radar Code (Processing 4)](Radar_Code.txt)
 
+## Circuit Diagram
+
+![](mech_4.png)
+
+
 ## Final Video
 
 https://youtu.be/ssDoaV2ijIs?is=c7USthONTxHGXK3_
