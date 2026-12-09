@@ -41,6 +41,10 @@ I did not reach my goal of having everything done and starting with my stretch g
 
 ![](mech_4.png)
 
+## System Diagram
+
+![](MECH_5.png)
+
 ## Code
 Here is the code of both the radar system and the arduino.
 
@@ -49,7 +53,7 @@ Here is the code of both the radar system and the arduino.
 
 ## Final Video
 
-https://youtu.be/ssDoaV2ijIs?is=c7USthONTxHGXK3_
+<iframe width="560" height="315" src="https://youtu.be/ssDoaV2ijIs?is=c7USthONTxHGXK3_" frameborder="0" allowfullscreen></iframe>
 
 ## Reflection and Future Improvements
 
